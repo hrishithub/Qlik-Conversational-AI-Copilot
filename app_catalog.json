@@ -1,0 +1,8 @@
+{
+  "BankingCopilot.qvf": {
+    "description": "Interactive banking analytics application covering customers, branches, loans, deposits, transactions, financial exposure, customer risk, and portfolio performance."
+  },
+  "01_QVD_Extractor.qvf": {
+    "description": "QVD extraction and data preparation application used to extract source data and generate QVD files for downstream Qlik Sense analytics applications."
+  }
+}
